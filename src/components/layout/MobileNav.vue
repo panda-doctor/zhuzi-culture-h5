@@ -55,6 +55,17 @@ function confirmReset() {
   showToast('探索进度已清空，可以重新开始')
   if (route.path !== '/') void router.push('/')
 }
+
+// 先收起抽屉再打开弹层，避免弹层 z-index 低于抽屉而被遮挡
+function openSources() {
+  mobileNavOpen.value = false
+  sourcesOpen.value = true
+}
+
+function openReset() {
+  mobileNavOpen.value = false
+  resetOpen.value = true
+}
 </script>
 
 <template>
@@ -121,8 +132,8 @@ function confirmReset() {
           >
             声音{{ settings.soundEnabled ? '开' : '关' }}
           </button>
-          <button class="drawer__tool" type="button" @click="sourcesOpen = true">来源</button>
-          <button class="drawer__tool" type="button" @click="resetOpen = true">重置</button>
+          <button class="drawer__tool" type="button" @click="openSources">来源</button>
+          <button class="drawer__tool" type="button" @click="openReset">重置</button>
         </div>
       </aside>
 

@@ -276,6 +276,11 @@ function goNext() {
 
 .guide {
   padding: var(--sp-3) var(--sp-4);
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid var(--border-soft);
+  border-left: 3px solid var(--inkgreen);
+  border-radius: 18px;
+  box-shadow: var(--shadow-soft);
 }
 
 .guide__head {
@@ -356,7 +361,7 @@ function goNext() {
   padding: var(--sp-4);
   border-left: 2px solid var(--gold);
   border-radius: 0 var(--r-md) var(--r-md) 0;
-  background: rgba(250, 247, 239, 0.85);
+  background: rgba(255, 255, 255, 0.9);
 }
 
 .culture-card-block__text {

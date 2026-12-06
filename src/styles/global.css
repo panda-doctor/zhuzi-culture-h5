@@ -11,10 +11,13 @@
   position: relative;
   display: flex;
   width: 100%;
+  min-height: 100vh;
   min-height: 100dvh;
   background:
-    radial-gradient(120% 80% at 50% 0%, rgba(250, 247, 239, 0.9) 0%, rgba(244, 240, 229, 0) 60%),
-    var(--paper);
+    radial-gradient(circle at 12% 6%, rgba(210, 238, 218, 0.62) 0, rgba(210, 238, 218, 0) 26rem),
+    radial-gradient(circle at 88% 10%, rgba(255, 232, 208, 0.58) 0, rgba(255, 232, 208, 0) 24rem),
+    radial-gradient(circle at 78% 94%, rgba(213, 237, 241, 0.62) 0, rgba(213, 237, 241, 0) 28rem),
+    linear-gradient(135deg, #f7faf5 0%, #fbfcf7 52%, #f4f9f6 100%);
   isolation: isolate;
 }
 
@@ -25,7 +28,7 @@
 
 @media (min-width: 480px) {
   body {
-    background: radial-gradient(70% 60% at 50% 0%, #e6e1d2 0%, #cfcabb 100%);
+    background: radial-gradient(70% 60% at 50% 0%, #e9efe5 0%, #d5dccf 100%);
   }
 }
 
@@ -58,6 +61,7 @@
   position: relative;
   display: flex;
   flex-direction: column;
+  min-height: 100vh;
   min-height: 100dvh;
   padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px));
 }
@@ -151,7 +155,8 @@
 
 .card--flat {
   box-shadow: none;
-  background: rgba(250, 247, 239, 0.65);
+  background: rgba(255, 255, 255, 0.78);
+  border-color: var(--border-soft);
 }
 
 .card--bamboo {
@@ -189,8 +194,8 @@
 
 .btn--primary {
   color: #ffffff;
-  background: var(--btn-brand);
-  box-shadow: 0 8px 20px rgba(38, 68, 54, 0.18);
+  background: linear-gradient(135deg, #397a63, #2f6654);
+  box-shadow: 0 10px 24px rgba(43, 78, 61, 0.2);
 }
 
 .btn--primary:active {
@@ -399,8 +404,8 @@
   }
 
   .btn--primary:hover {
-    background: var(--btn-brand-hover);
-    box-shadow: 0 12px 26px rgba(38, 68, 54, 0.26);
+    background: linear-gradient(135deg, #326b57, #275947);
+    box-shadow: 0 12px 26px rgba(43, 78, 61, 0.28);
   }
 
   .btn--ghost:hover {

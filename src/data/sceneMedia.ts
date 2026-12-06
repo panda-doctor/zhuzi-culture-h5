@@ -30,15 +30,15 @@ export const SCENE_MEDIA: Record<SceneId, SceneMedia> = {
     alt: '五夫镇山水全景',
     credit: '待补充：摄影者 / 拍摄地点',
     license: '待补充',
-    enabled: false
+    enabled: true
   },
   fangtang: {
     id: 'fangtang',
     src: `${basePath}/fangtang.jpg`,
-    alt: '半亩方塘实景',
-    credit: '待补充：摄影者 / 拍摄地点',
-    license: '待补充',
-    enabled: false
+    alt: '半亩方塘意象',
+    credit: '数字水墨 · 自制插画',
+    license: '自有',
+    enabled: true
   },
   shuyuan: {
     id: 'shuyuan',
@@ -46,7 +46,7 @@ export const SCENE_MEDIA: Record<SceneId, SceneMedia> = {
     alt: '兴贤书院实景',
     credit: '待补充：摄影者 / 拍摄地点',
     license: '待补充',
-    enabled: false
+    enabled: true
   },
   ziyang: {
     id: 'ziyang',
@@ -54,7 +54,7 @@ export const SCENE_MEDIA: Record<SceneId, SceneMedia> = {
     alt: '紫阳楼实景',
     credit: '待补充：摄影者 / 拍摄地点',
     license: '待补充',
-    enabled: false
+    enabled: true
   },
   shecang: {
     id: 'shecang',
@@ -62,7 +62,7 @@ export const SCENE_MEDIA: Record<SceneId, SceneMedia> = {
     alt: '五夫社仓实景',
     credit: '待补充：摄影者 / 拍摄地点',
     license: '待补充',
-    enabled: false
+    enabled: true
   }
 }
 

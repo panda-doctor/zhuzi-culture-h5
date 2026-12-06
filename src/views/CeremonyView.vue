@@ -551,6 +551,7 @@ function finish() {
     grid-template-rows: minmax(0, 1fr);
     align-items: center;
     gap: 0 clamp(32px, 3vw, 56px);
+    min-height: calc(100vh - var(--topbar-h) - 190px);
     min-height: calc(100dvh - var(--topbar-h) - 190px);
   }
 

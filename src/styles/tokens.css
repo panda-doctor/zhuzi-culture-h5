@@ -1,25 +1,45 @@
 /**
  * 设计令牌：色彩、字体、间距、圆角、阴影、动效节奏
  * 色彩体系严格对齐《实施计划》8.2 推荐色彩，不引入大面积金色与厚重纹理
+ * 第三轮：晴山映水·明亮宋韵 —— 明亮暖白底 + 薄荷绿/晴水蓝/淡杏环境色 + 竹青品牌色
  */
 :root {
   /* —— 色彩 —— */
-  --paper: #f5f1e7; /* 宣纸白：主背景 */
-  --paper-light: #fbf8f0; /* 提亮纸面：卡片 */
-  --paper-deep: #eee9dc; /* 压暗纸面：分区背景 */
-  --bamboo: #a8c4b1; /* 淡竹青：次级背景、地图区域 */
-  --bamboo-soft: #dce6d8; /* 浅竹青：浅色卡片、标签背景 */
-  --inkgreen: #315b4c; /* 品牌绿：主按钮、选中状态 */
-  --inkgreen-deep: #274036; /* 深竹墨绿：主标题 */
-  --cinnabar: #b85e4b; /* 朱砂红：印章、重点 */
-  --cinnabar-soft: #d08a75;
-  --gold: #b39460; /* 古金：细线、装饰 */
-  --gold-soft: #d6c6a3;
-  --ink: #34463d; /* 墨绿：正文 */
+  --paper: #f7faf5; /* 明亮暖白：主背景 */
+  --paper-light: #ffffff; /* 纯白纸面：卡片 */
+  --paper-deep: #edf2ea; /* 浅灰绿：分区背景 */
+  --bamboo: #a8c9b4; /* 淡竹青：次级背景、地图区域 */
+  --bamboo-soft: #e2eee4; /* 浅竹青：浅色卡片、标签背景 */
+  --inkgreen: #2f6654; /* 品牌竹青：主按钮、选中状态 */
+  --inkgreen-deep: #214638; /* 深竹墨绿：主标题 */
+  --cinnabar: #c9654d; /* 朱砂红：印章、重点 */
+  --cinnabar-soft: #e58b68; /* 莲花橙：强调、选中边条 */
+  --gold: #c5a46a; /* 柔金：细线、装饰 */
+  --gold-soft: #d9cba9;
+  --ink: #43564c; /* 墨绿：正文 */
   --ink-soft: #64746b; /* 次要文字 */
-  --ink-faint: #89948a; /* 弱化文字 */
-  --mist: #e7e5dc; /* 浅雾灰：分隔线、卡片背景 */
-  --mist-line: #ddd8ca; /* 细边框 */
+  --ink-faint: #77877d; /* 弱化文字 */
+  --mist: #eaf1ea; /* 浅雾灰：分隔线、卡片背景 */
+  --mist-line: #dce8dd; /* 细边框 */
+
+  /* —— 晴山映水：明亮环境色与表面 —— */
+  --page-bg: #f7faf5;
+  --page-glow-mint: #e7f4e9;
+  --page-glow-blue: #e6f3f6;
+  --page-glow-apricot: #fff5e8;
+  --surface: #ffffff;
+  --surface-soft: #f0f8f1;
+  --surface-warm: #fffaf2;
+  --brand: #2f6654;
+  --brand-deep: #214638;
+  --text-primary: #263f35;
+  --text-body: #43564c;
+  --text-muted: #77877d;
+  --accent-lotus: #e58b68;
+  --accent-vermilion: #c9654d;
+  --accent-gold: #c5a46a;
+  --border-soft: #dce8dd;
+  --shadow-soft: 0 12px 32px rgba(43, 78, 61, 0.08);
 
   /* —— 字体 —— */
   --font-title: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", "SimSun", serif;
@@ -74,35 +94,35 @@
    =========================================================== */
 :root {
   /* —— 墨色五级（由深到浅，用于层级而非加粗） —— */
-  --ink-1: #263a32;
+  --ink-1: #263f35;
   --ink-2: #34463d;
   --ink-3: #64746b;
-  --ink-4: #89948a;
-  --ink-5: #b7b7ac;
+  --ink-4: #77877d;
+  --ink-5: #a9b5ac;
 
-  /* —— 主按钮状态色（纯色，不用复杂渐变） —— */
-  --btn-brand: #315b4c;
-  --btn-brand-hover: #284d40;
-  --btn-brand-active: #203f34;
+  /* —— 主按钮状态色（品牌竹青，柔和渐变在按钮样式内定义） —— */
+  --btn-brand: #2f6654;
+  --btn-brand-hover: #275947;
+  --btn-brand-active: #204a3a;
   --btn-disabled: #b8c3b9;
   --btn-disabled-text: #f7f6f0;
 
   /* —— 纸面四层 —— */
-  --paper-raise: #fbf8f1; /* 抬起的纸片 */
-  --paper-base: #f4f0e5; /* 桌面底色 */
-  --paper-sunken: #ede7d8; /* 下沉分区 */
-  --paper-edge: #e2d9c5; /* 纸边与压痕 */
+  --paper-raise: #ffffff; /* 抬起的纸片 */
+  --paper-base: #f3f8f2; /* 桌面底色 */
+  --paper-sunken: #ebf1ea; /* 下沉分区 */
+  --paper-edge: #dde7db; /* 纸边与压痕 */
 
-  /* —— 品牌栏（深竹墨绿，避免死黑） —— */
-  --rail-1: #263b31;
-  --rail-2: #1d3028;
+  /* —— 品牌栏（深竹墨绿，顶部偏竹青、底部略带蓝绿，避免死黑） —— */
+  --rail-1: #244b3d;
+  --rail-2: #1d3a33;
   --rail-line: rgba(214, 198, 163, 0.16);
-  --rail-text: #f5f1e7;
-  --rail-text-soft: rgba(245, 241, 231, 0.62);
+  --rail-text: #f7f7ec;
+  --rail-text-soft: rgba(198, 216, 203, 0.78);
 
   /* —— 描边与光 —— */
-  --gold-line: rgba(180, 154, 104, 0.42);
-  --gold-glow: rgba(180, 154, 104, 0.16);
+  --gold-line: rgba(197, 164, 106, 0.42);
+  --gold-glow: rgba(197, 164, 106, 0.16);
   --ring: 0 0 0 2px var(--paper-base), 0 0 0 4px rgba(54, 89, 75, 0.45);
 
   /* —— 阴影四级：方向一致、极轻 —— */
@@ -126,4 +146,3 @@
   --dur-ink: 760ms;
   --ease-ink: cubic-bezier(0.16, 0.84, 0.32, 1);
 }
-

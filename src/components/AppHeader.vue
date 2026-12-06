@@ -74,7 +74,7 @@ function onBack() {
   gap: var(--sp-2);
   padding: calc(env(safe-area-inset-top, 0px) + 6px) var(--sp-2) 6px;
   min-height: var(--header-h);
-  background: linear-gradient(180deg, rgba(245, 241, 231, 0.97) 30%, rgba(245, 241, 231, 0.72) 78%, rgba(245, 241, 231, 0));
+  background: linear-gradient(180deg, rgba(247, 250, 245, 0.95) 30%, rgba(247, 250, 245, 0.7) 78%, rgba(247, 250, 245, 0));
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
 }

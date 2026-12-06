@@ -66,7 +66,7 @@ const usable = computed(() => Boolean(media.value) && !failed.value)
   overflow: hidden;
   border-radius: var(--r-md);
   background: var(--paper-sunken);
-  box-shadow: inset 0 0 0 1px rgba(180, 154, 104, 0.24);
+  box-shadow: inset 0 0 0 1px var(--border-soft);
 }
 
 .plate__img {

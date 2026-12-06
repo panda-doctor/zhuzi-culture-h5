@@ -109,6 +109,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
   flex-direction: column;
   width: 100%;
   max-width: var(--shell-max);
+  max-height: 86vh;
   max-height: 86dvh;
   padding: var(--sp-5) var(--sp-5) calc(var(--sp-4) + env(safe-area-inset-bottom, 0px));
   border-radius: var(--r-lg) var(--r-lg) 0 0;
@@ -247,6 +248,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
 
   .sheet__panel {
     max-width: 780px;
+    max-height: 84vh;
     max-height: 84dvh;
     border-radius: var(--r-lg);
     box-shadow: var(--shadow-4);

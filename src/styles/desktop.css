@@ -10,7 +10,7 @@
   }
 
   body {
-    background: #d8d3c3;
+    background: #dbe1d5;
   }
 
   /* —— 外壳：固定左栏 + 自适应右栏 —— */
@@ -25,12 +25,14 @@
     width: 100%;
     max-width: none;
     margin: 0;
+    min-height: 100vh;
     min-height: 100dvh;
     box-shadow: none;
     background:
-      radial-gradient(80% 38% at 8% 0%, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0) 62%),
-      radial-gradient(60% 50% at 100% 100%, rgba(168, 196, 177, 0.16), rgba(168, 196, 177, 0) 70%),
-      var(--paper-base);
+      radial-gradient(circle at 12% 8%, rgba(210, 238, 218, 0.72) 0, rgba(210, 238, 218, 0) 28rem),
+      radial-gradient(circle at 88% 12%, rgba(255, 232, 208, 0.66) 0, rgba(255, 232, 208, 0) 25rem),
+      radial-gradient(circle at 76% 88%, rgba(213, 237, 241, 0.68) 0, rgba(213, 237, 241, 0) 30rem),
+      linear-gradient(135deg, #f7faf5 0%, #fbfcf7 52%, #f4f9f6 100%);
   }
 
   /* 内容区：宽屏上限 1180，左右留出呼吸 */
@@ -56,6 +58,7 @@
     top: 0;
     display: flex;
     flex-direction: column;
+    height: 100vh;
     height: 100dvh;
     padding: 32px 24px 20px;
     color: var(--rail-text);
@@ -187,7 +190,7 @@
   }
 
   .chap.is-active {
-    background: rgba(239, 233, 218, 0.1);
+    background: rgba(226, 244, 230, 0.14);
     color: var(--rail-text);
   }
 
@@ -232,9 +235,9 @@
   }
 
   .chap.is-done .chap__state {
-    border: 1px solid rgba(214, 138, 117, 0.85);
-    color: #ecb7a6;
-    background: rgba(183, 92, 67, 0.2);
+    border: 1px solid rgba(197, 164, 106, 0.85);
+    color: #ecd3a2;
+    background: rgba(197, 164, 106, 0.2);
   }
 
   /* 进度块 */
@@ -258,7 +261,7 @@
   }
 
   .rail__meter i.is-on {
-    background: linear-gradient(90deg, rgba(214, 198, 163, 0.9), rgba(183, 92, 67, 0.9));
+    background: linear-gradient(90deg, #e5c88a, #e58b68);
   }
 
   .rail__count {
@@ -286,9 +289,9 @@
   }
 
   .rail .btn--primary {
-    color: #1f2b25;
-    background: linear-gradient(150deg, #e8dfc8, #cfc0a0);
-    box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    background: linear-gradient(135deg, #397a63, #2f6654);
+    box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.45);
   }
 
   .rail .btn--primary:disabled {
@@ -346,7 +349,7 @@
     top: 0;
     z-index: 40;
     padding: 16px 0 14px;
-    background: linear-gradient(180deg, rgba(244, 240, 229, 0.96) 62%, rgba(244, 240, 229, 0));
+    background: linear-gradient(180deg, rgba(247, 250, 245, 0.92) 62%, rgba(247, 250, 245, 0));
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
   }

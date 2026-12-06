@@ -196,6 +196,7 @@ function toggleSound() {
 <style scoped>
 .home {
   position: relative;
+  min-height: 100vh;
   min-height: 100dvh;
   overflow: hidden;
   background:
@@ -259,6 +260,7 @@ function toggleSound() {
   z-index: 2;
   display: flex;
   flex-direction: column;
+  min-height: 100vh;
   min-height: 100dvh;
   padding: calc(env(safe-area-inset-top, 0px) + 62px) var(--sp-5)
     calc(env(safe-area-inset-bottom, 0px) + 22px);
@@ -461,6 +463,7 @@ function toggleSound() {
   gap: var(--sp-4);
   width: 100%;
   max-width: var(--shell-max);
+  max-height: 88vh;
   max-height: 88dvh;
   padding: var(--sp-5) var(--sp-5) calc(var(--sp-4) + env(safe-area-inset-bottom, 0px));
   border-radius: var(--r-lg) var(--r-lg) 0 0;
@@ -639,6 +642,7 @@ function toggleSound() {
       "foot plate";
     align-items: start;
     gap: 0 clamp(40px, 4vw, 64px);
+    min-height: calc(100vh - var(--topbar-h) - 56px);
     min-height: calc(100dvh - var(--topbar-h) - 56px);
     padding: 20px 0 56px;
   }
@@ -763,6 +767,7 @@ function toggleSound() {
 
   .sheet__panel {
     max-width: 600px;
+    max-height: 84vh;
     max-height: 84dvh;
     border-radius: var(--r-lg);
     box-shadow: var(--shadow-4);

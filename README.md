@@ -144,10 +144,8 @@ zhuzi-culture-h5/
 interface UserProgress {
   version: number
   completedChapters: string[]
-  collectedStamps: string[]
   selectedBlessing: string
   ceremonyCompleted: boolean
-  posterCreated: boolean
   updatedAt: string
 }
 ```
@@ -162,7 +160,7 @@ interface UserProgress {
 4. 重新体验需二次确认，确认后清空印记、仪式与礼笺状态；
 5. 仅保存体验进度与祝语，不采集姓名、手机号等个人信息。
 
-健壮性：`utils/storage.ts` 处理了 localStorage 不可用（隐私模式/被拦截）、JSON 解析失败、版本不匹配、脏数据（`validation.ts` 归一化并过滤未知章节 id）四种情况，任何异常都回落到默认进度而不会白屏。
+健壮性：`utils/storage.ts` 处理了 localStorage 不可用（隐私模式/被拦截）、JSON 解析失败、版本不匹配、脏数据（`validation.ts` 归一化并过滤未知章节 id、收敛祝语到白名单）四种情况，任何异常都回落到默认进度而不会白屏；存储不可用时会提示用户。
 
 ---
 

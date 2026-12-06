@@ -1,15 +1,23 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, onMounted } from 'vue'
 import { useSettingsStore } from '@/stores/settings'
-import { toastText, toastVisible } from '@/composables/useToast'
+import { useProgressStore } from '@/stores/progress'
+import { showToast, toastText, toastVisible } from '@/composables/useToast'
 import AppShell from '@/components/layout/AppShell.vue'
 
 const settings = useSettingsStore()
+const progress = useProgressStore()
 
 const shellClass = computed(() => ({
   'paper-grain': true,
   'reduce-motion': settings.reduceMotion
 }))
+
+onMounted(() => {
+  if (!progress.storageOk) {
+    showToast('当前浏览器无法保存进度，刷新后可能丢失', 4200)
+  }
+})
 </script>
 
 <template>
@@ -33,6 +41,7 @@ const shellClass = computed(() => ({
 <style scoped>
 .app-root {
   position: relative;
+  min-height: 100vh;
   min-height: 100dvh;
 }
 

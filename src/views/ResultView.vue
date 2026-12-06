@@ -53,7 +53,6 @@ function openSave() {
     return
   }
   play('tap')
-  progress.markPosterCreated()
   overlayOpen.value = true
   if (!needsLongPress.value) {
     const started = triggerDownload(posterUrl.value, fileName.value)
@@ -391,6 +390,7 @@ function backToExplore() {
   padding: var(--sp-4);
   border-radius: var(--r-lg);
   background: var(--paper-light);
+  max-height: 92vh;
   max-height: 92dvh;
   overflow-y: auto;
 }

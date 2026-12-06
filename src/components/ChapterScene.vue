@@ -16,8 +16,8 @@ const props = withDefaults(
   <div class="scene" :class="[`scene--${props.variant}`, { 'is-still': props.still }]">
     <!-- 方塘：半亩方塘 -->
     <svg v-if="variant === 'pond'" viewBox="0 0 360 220" role="img" :aria-label="label || '半亩方塘场景'">
-      <rect width="360" height="220" fill="#F8F4E9" />
-      <circle cx="286" cy="52" r="20" fill="#B75C43" fill-opacity=".08" />
+      <rect width="360" height="220" fill="#FCF9F0" />
+      <circle cx="286" cy="52" r="20" fill="#E58B68" fill-opacity=".12" />
 
       <path
         d="M0 118V98c30-26 55-8 80-26 28-20 50 10 78 22 28-26 48-38 72-22 28 18 62-8 90 6 16 10 30 2 40 6v34z"
@@ -62,7 +62,7 @@ const props = withDefaults(
 
     <!-- 书院：兴贤书院 -->
     <svg v-else-if="variant === 'academy'" viewBox="0 0 360 220" role="img" :aria-label="label || '兴贤书院场景'">
-      <rect width="360" height="220" fill="#F8F4E9" />
+      <rect width="360" height="220" fill="#FCF9F0" />
       <path
         d="M0 112V96c34-22 58-6 84-22 26-18 48 8 76 20 26-22 46-32 70-18 26 16 60-8 86 4 14 8 32 2 44 6v26z"
         fill="#A8C4B1"
@@ -105,7 +105,7 @@ const props = withDefaults(
 
     <!-- 紫阳楼 -->
     <svg v-else-if="variant === 'pavilion'" viewBox="0 0 360 220" role="img" :aria-label="label || '紫阳楼场景'">
-      <rect width="360" height="220" fill="#F8F4E9" />
+      <rect width="360" height="220" fill="#FCF9F0" />
       <path
         d="M0 126v-16c38-20 66-4 96-18 28-14 52 8 82 16 30-20 54-26 80-12 24 14 62-6 102 8v22z"
         fill="#A8C4B1"
@@ -150,7 +150,7 @@ const props = withDefaults(
 
     <!-- 朱子社仓 -->
     <svg v-else viewBox="0 0 360 220" role="img" :aria-label="label || '朱子社仓场景'">
-      <rect width="360" height="220" fill="#F8F4E9" />
+      <rect width="360" height="220" fill="#FCF9F0" />
       <path
         d="M0 118V102c36-18 62-4 92-16 28-12 50 8 78 14 28-16 52-22 78-8 24 12 60-6 96 4v22z"
         fill="#A8C4B1"
@@ -206,7 +206,7 @@ const props = withDefaults(
   width: 100%;
   overflow: hidden;
   border-radius: var(--r-lg);
-  background: #f8f4e9;
+  background: #fcf9f0;
 }
 
 .scene svg {

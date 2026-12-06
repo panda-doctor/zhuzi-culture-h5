@@ -13,6 +13,9 @@ interface Ripple {
   y: number
 }
 
+const photoReady = ref(false)
+const photoFailed = ref(false)
+
 const revealed = ref(0)
 const ripples = ref<Ripple[]>([])
 const selected = ref<string | null>(null)
@@ -89,6 +92,17 @@ function retry() {
         </g>
         <path d="M120 214c12 5 26 5 38 0" fill="none" stroke="#36594B" stroke-opacity=".28" />
       </svg>
+
+      <img
+        v-if="!photoFailed"
+        class="pond__photo"
+        :class="{ 'is-ready': photoReady }"
+        src="/images/fangtang-pond.jpg"
+        alt=""
+        aria-hidden="true"
+        @load="photoReady = true"
+        @error="photoFailed = true"
+      />
 
       <RippleEffect
         v-for="ripple in ripples"
@@ -185,6 +199,21 @@ function retry() {
   width: 100%;
   height: 100%;
   display: block;
+}
+
+.pond__photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity var(--dur) var(--ease-soft);
+  pointer-events: none;
+}
+
+.pond__photo.is-ready {
+  opacity: 1;
 }
 
 .pond__hint {

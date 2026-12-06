@@ -1,5 +1,9 @@
 <script setup lang="ts">
+import { ref } from 'vue'
 import type { ChapterConfig } from '@/data/chapters'
+
+const photoReady = ref(false)
+const photoFailed = ref(false)
 
 const props = withDefaults(
   defineProps<{
@@ -107,6 +111,17 @@ function isDone(chapter: ChapterConfig): boolean {
       <rect x="0.5" y="0.5" width="359" height="499" fill="none" stroke="#B49A68" stroke-opacity=".28" />
     </svg>
 
+    <img
+      v-if="!photoFailed"
+      class="map__photo"
+      :class="{ 'is-ready': photoReady }"
+      src="/images/wufu-map.jpg"
+      alt=""
+      aria-hidden="true"
+      @load="photoReady = true"
+      @error="photoFailed = true"
+    />
+
     <button
       v-for="chapter in chapters"
       :key="chapter.id"
@@ -145,6 +160,21 @@ function isDone(chapter: ChapterConfig): boolean {
   width: 100%;
   height: 100%;
   display: block;
+}
+
+.map__photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity var(--dur-fast) var(--ease-out);
+  pointer-events: none;
+}
+
+.map__photo.is-ready {
+  opacity: 1;
 }
 
 .hotspot {

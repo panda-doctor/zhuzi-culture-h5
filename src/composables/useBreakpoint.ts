@@ -35,9 +35,14 @@ export function useBreakpoint(query: string): Ref<boolean> {
   return matches
 }
 
-/** 桌面工作台阈值：与页面双栏布局的 1200px 保持一致 */
+/** 桌面工作台（内容双栏 + 探索内联详情）阈值：与各页双栏布局的 1200px 保持一致 */
 export function useIsDesktop(): Ref<boolean> {
   return useBreakpoint('(min-width: 1200px)')
+}
+
+/** 品牌栏/顶栏出现阈值：与 AppHeader、MobileNav 的隐藏阈值 1024px 保持一致 */
+export function useHasRail(): Ref<boolean> {
+  return useBreakpoint('(min-width: 1024px)')
 }
 
 /** 是否支持悬停与精细指针（用于桌面光晕等增强效果） */

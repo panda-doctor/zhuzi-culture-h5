@@ -341,7 +341,7 @@ function confirmReset() {
   margin: var(--sp-4) 0;
   padding: var(--sp-3) var(--sp-4);
   border-radius: var(--r-md);
-  background: rgba(231, 229, 220, 0.5);
+  background: rgba(240, 248, 241, 0.6);
 }
 
 .sheet__stamp-name {
